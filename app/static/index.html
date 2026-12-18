@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b4d">
+  <title>QuizDesk — Mock exams, made simple</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="QuizDesk home">
+      <span class="brand-mark">Q</span><span>quiz<span class="brand-light">desk</span></span>
+    </a>
+    <div id="account-bar" class="account-bar" hidden>
+      <span id="welcome-user" class="welcome-user"></span>
+      <button id="logout-button" class="button button-quiet button-small" type="button">Sign out</button>
+    </div>
+  </header>
+  <main id="app" class="main-content" aria-live="polite">
+    <div class="loading"><span class="spinner"></span> Preparing your workspace…</div>
+  </main>
+  <footer class="footer">Focused practice. Fair results.</footer>
+</body>
+
+</html>
